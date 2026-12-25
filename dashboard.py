@@ -10,6 +10,7 @@ from dotenv import load_dotenv
 from data_source import load_all, legs_from_df
 from model import optimize, evaluate, totals, run_scenarios, with_weather
 
+PHOTO = "assets/seabourn_ovation.jpg"
 load_dotenv()
 HAS_NEO4J = bool(os.getenv("NEO4J_PASSWORD"))  # False on a public deployment: the app then runs on the exported CSV files
 st.set_page_config(page_title="Seabourn Ovation – aide à la décision", layout="wide")
@@ -49,9 +50,12 @@ weather = (h0, slope) if (use_wx and has_wx) else None
 tab1, tab2, tab3, tab4, tab5 = st.tabs(["Navire", "Itinéraire", "Contraintes", "Optimisation", "Sensibilité"])
 
 with tab1:
-    c = st.columns(4)
-    c[0].metric("Longueur", f"{ship['loa_m']} m"); c[1].metric("Vitesse de service", f"{ship['service_speed_kn']} nœuds")
-    c[2].metric("Puissance installée", f"{ship['installed_gen_power_kw']:,} kW".replace(",", " ")); c[3].metric("Jauge brute", f"{ship['gross_tonnage']:,} GRT".replace(",", " "))
+    left, right = st.columns([3, 2])
+    if os.path.exists(PHOTO):
+        left.image(PHOTO, caption="Le Seabourn Ovation. Photo : cruisemapper.com", width="stretch")
+    m1, m2 = right.columns(2)
+    m1.metric("Longueur", f"{ship['loa_m']} m"); m2.metric("Vitesse de service", f"{ship['service_speed_kn']} nœuds")
+    m1.metric("Puissance installée", f"{ship['installed_gen_power_kw']:,} kW".replace(",", " ")); m2.metric("Jauge brute", f"{ship['gross_tonnage']:,} GRT".replace(",", " "))
     labels = {"name": "Nom", "builder": "Chantier", "delivery_date": "Livraison", "loa_m": "Longueur (m)", "beam_m": "Largeur coque (m)",
               "gross_tonnage": "Jauge brute (GRT)", "installed_gen_power_kw": "Puissance installée (kW)", "n_generators": "Nombre de générateurs",
               "gen_power_kw": "Puissance par générateur (kW)", "service_speed_kn": "Vitesse de service (nœuds)", "service_power_kw": "Puissance à la vitesse de service (kW)",
