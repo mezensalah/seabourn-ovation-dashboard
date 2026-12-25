@@ -1,0 +1,10 @@
+id,lat,lon,definition,source
+WZ1,40.3,1.1,hand-chosen offshore sampling point near the leg route (approximate),ERA5-Ocean via Open-Meteo Marine API (0.5 deg grid)
+WZ2,38.5,0.5,hand-chosen offshore sampling point near the leg route (approximate),ERA5-Ocean via Open-Meteo Marine API (0.5 deg grid)
+WZ3,36.55,-2.5,hand-chosen offshore sampling point near the leg route (approximate),ERA5-Ocean via Open-Meteo Marine API (0.5 deg grid)
+WZ4,36.3,-4.8,hand-chosen offshore sampling point near the leg route (approximate),ERA5-Ocean via Open-Meteo Marine API (0.5 deg grid)
+WZ5,35.6,-6.6,hand-chosen offshore sampling point near the leg route (approximate),ERA5-Ocean via Open-Meteo Marine API (0.5 deg grid)
+WZ6,34.6,-7.1,hand-chosen offshore sampling point near the leg route (approximate),ERA5-Ocean via Open-Meteo Marine API (0.5 deg grid)
+WZ7,36.1,-6.3,hand-chosen offshore sampling point near the leg route (approximate),ERA5-Ocean via Open-Meteo Marine API (0.5 deg grid)
+WZ8,39.2,-9.85,hand-chosen offshore sampling point near the leg route (approximate),ERA5-Ocean via Open-Meteo Marine API (0.5 deg grid)
+WZ9,39.9,-9.45,hand-chosen offshore sampling point near the leg route (approximate),ERA5-Ocean via Open-Meteo Marine API (0.5 deg grid)

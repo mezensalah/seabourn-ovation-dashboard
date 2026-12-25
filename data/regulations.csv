@@ -1,0 +1,5 @@
+id,name,type,limit_value,unit,valid_from,valid_to,source,url
+R1,Global sulphur limit outside ECAs,fuel_sulphur_limit,3.5,% m/m,2012-01-01,2019-12-31,MARPOL Annex VI Reg.14 (IMO),https://www.imo.org/en/ourwork/environment/pages/sulphur-oxides-%28sox%29-%E2%80%93-regulation-14.aspx
+R2,Global sulphur limit from 2020,fuel_sulphur_limit,0.5,% m/m,2020-01-01,,MARPOL Annex VI Reg.14 (IMO 2020),https://www.imo.org/en/mediacentre/pressbriefings/pages/02-imo-2020.aspx
+R3,EU berth sulphur limit,fuel_sulphur_limit_at_berth,0.1,% m/m,2010-01-01,,EU Sulphur Directive (as summarised by UK P&I Club; see also Directive (EU) 2016/802),https://www.ukpandi.com/news-and-resources/articles/2014/emission-standards-soxnox
+R4,Mediterranean SOx Emission Control Area,emission_control_area,0.1,% m/m,2025-05-01,,IMO MEPC 79 (2022),https://imo.org/en/MediaCentre/HotTopics/Pages/Sulphur-2020.aspx

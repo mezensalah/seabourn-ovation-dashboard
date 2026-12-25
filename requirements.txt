@@ -1,0 +1,8 @@
+ortools>=9.8
+neo4j>=5.0
+pandas>=2.0
+numpy>=1.24
+python-dotenv>=1.0
+streamlit>=1.40
+plotly>=5.20
+requests>=2.31

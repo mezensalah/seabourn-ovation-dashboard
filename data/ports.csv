@@ -1,0 +1,11 @@
+name,country,lat,lon,eu_port,tz_offset_h,coord_note
+Barcelona,Spain,41.35,2.17,True,2,"approximate port-area coordinates, to verify with NGA World Port Index"
+Valencia,Spain,39.45,-0.32,True,2,"approximate port-area coordinates, to verify with NGA World Port Index"
+Cartagena,Spain,37.59,-0.98,True,2,"approximate port-area coordinates, to verify with NGA World Port Index"
+Malaga,Spain,36.71,-4.42,True,2,"approximate port-area coordinates, to verify with NGA World Port Index"
+Gibraltar,Gibraltar (UK),36.14,-5.35,False,2,"approximate port-area coordinates, to verify with NGA World Port Index"
+Casablanca,Morocco,33.6,-7.62,False,0,"approximate port-area coordinates, to verify with NGA World Port Index"
+Tangier,Morocco,35.79,-5.81,False,0,"approximate port-area coordinates, to verify with NGA World Port Index"
+Cadiz,Spain,36.53,-6.29,True,2,"approximate port-area coordinates, to verify with NGA World Port Index"
+Leixoes,Portugal,41.18,-8.7,True,1,"approximate port-area coordinates, to verify with NGA World Port Index"
+Lisbon,Portugal,38.7,-9.15,True,1,"approximate port-area coordinates, to verify with NGA World Port Index"
